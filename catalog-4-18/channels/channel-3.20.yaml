@@ -9,6 +9,9 @@ entries:
   - name: gatekeeper-operator-product.v3.20.2
     replaces: gatekeeper-operator-product.v3.20.1
     skipRange: <3.20.2
+  - name: gatekeeper-operator-product.v3.20.3
+    replaces: gatekeeper-operator-product.v3.20.2
+    skipRange: <3.20.3
 name: "3.20"
 package: gatekeeper-operator-product
 schema: olm.channel
